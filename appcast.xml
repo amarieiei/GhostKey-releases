@@ -1,0 +1,14 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>GhostKey for Mac</title>
+        <item>
+            <title>1.0</title>
+            <pubDate>Sat, 26 Dec 2026 00:20:24 +0200</pubDate>
+            <sparkle:version>1</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/amarieiei/GhostKey-releases/releases/download/v1.0/GhostKeyMac-1.0.zip" length="2620897" type="application/octet-stream" sparkle:edSignature="QjW1pRCU0pm+qQBvNiW0vb8XHacjVex/oTZgW3OyYURp+5K9gS4g5O5ZSswM/cvi/2R5nz4M1ogbR8nLEHUcAw=="/>
+        </item>
+    </channel>
+</rss>
