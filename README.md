@@ -12,7 +12,7 @@ The Mac companion of **GhostKey**, the app that turns your iPhone or iPad into a
 ## First setup
 
 1. In the menu bar, click the GhostKey icon. If it shows the Accessibility warning, click **Open System Settings…** and switch on GhostKey for Mac. This permission is what lets the app press keys on your Mac.
-2. Open GhostKey on your iPhone or iPad, make sure both devices are on the same Wi-Fi (or connected by USB), and enter the pairing code shown in the Mac menu (**Pairing code**).
+2. Open GhostKey on your iPhone or iPad, make sure both devices are on the same Wi-Fi (or connected by USB) and enter the pairing code shown in the Mac menu.
 
 ## Updates
 
@@ -20,7 +20,7 @@ Choose **Check for Updates…** in the menu bar menu. The app only checks when y
 
 ## Privacy
 
-GhostKey works entirely on your local network. Nothing is sent to any server, and there is no account, analytics or tracking. The only internet request the Mac app can make is the update check you start yourself, which contacts GitHub.
+GhostKey works entirely on your local network. Nothing is sent to any server and there is no account, analytics or tracking. The only internet request the Mac app can make is the update check you start yourself, which contacts GitHub.
 
 ## Support
 
