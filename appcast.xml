@@ -3,6 +3,18 @@
     <channel>
         <title>GhostKey for Mac</title>
         <item>
+            <title>1.0.2</title>
+            <pubDate>Sun, 27 Dec 2026 11:10:58 +0200</pubDate>
+            <sparkle:version>3</sparkle:version>
+            <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/amarieiei/GhostKey-releases/releases/download/v1.0.2/GhostKeyMac-1.0.2.zip" length="2637438" type="application/octet-stream" sparkle:edSignature="WO/vduy6k8eoFtLdZJZBd56NkLCvNt3Nltg9A5F43K9g1JnGk7J6X0H/QOsHyPvhW+o6x3nx1S2otR51dy9eBQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/amarieiei/GhostKey-releases/releases/download/v1.0.2/GhostKey%20for%20Mac3-2.delta" sparkle:deltaFrom="2" length="114858" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="974528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="FTca5JeM8/bh1pVZ1vE6tspnc1KmxewuEAM73HHllTebJqZ+1tgLJKqfyKuCl8UgAZFv+VmPsjtM7/PPglp3Dw=="/>
+                <enclosure url="https://github.com/amarieiei/GhostKey-releases/releases/download/v1.0.2/GhostKey%20for%20Mac3-1.delta" sparkle:deltaFrom="1" length="116358" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="974528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="b0j0W3Mxi9om03LSwDUNc4H8ZCzcvJxm/ZTFglvomQpWdMN93xExMKyLB6HGvhTJG+WYbIdRcIqwVNAIiR3YAA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.0.1</title>
             <pubDate>Sat, 26 Dec 2026 22:32:20 +0200</pubDate>
             <sparkle:version>2</sparkle:version>
@@ -19,7 +31,7 @@
             <sparkle:version>1</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/amarieiei/GhostKey-releases/releases/download/v1.0.1/GhostKeyMac-1.0.zip" length="2620897" type="application/octet-stream" sparkle:edSignature="QjW1pRCU0pm+qQBvNiW0vb8XHacjVex/oTZgW3OyYURp+5K9gS4g5O5ZSswM/cvi/2R5nz4M1ogbR8nLEHUcAw=="/>
+            <enclosure url="https://github.com/amarieiei/GhostKey-releases/releases/download/v1.0/GhostKeyMac-1.0.zip" length="2620897" type="application/octet-stream" sparkle:edSignature="QjW1pRCU0pm+qQBvNiW0vb8XHacjVex/oTZgW3OyYURp+5K9gS4g5O5ZSswM/cvi/2R5nz4M1ogbR8nLEHUcAw=="/>
         </item>
     </channel>
 </rss>
